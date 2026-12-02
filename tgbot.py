@@ -33,7 +33,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 log = logging.getLogger("senvora")
 
 # >>> Tokenni shu yerga qoʻying (qoʻshtirnoq ichiga, boʻsh joysiz) <<<
-TOKEN = os.environ.get("BOT_TOKEN") or "9178306821:AAGYQn9Xqbf895rs5w40EXRMBsy2N2LuqXc"
+TOKEN = os.environ.get("BOT_TOKEN") or "SHU_YERGA_TOKEN_QOYING"
 ADMIN_ID = int(os.environ.get("ADMIN_ID") or 8806995496)
 
 if TOKEN == "SHU_YERGA_TOKEN_QOYING":
